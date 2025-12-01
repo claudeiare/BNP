@@ -1,0 +1,2 @@
+!function(e){"use strict";var t="comp_aem_alert";var r;var o;(0,e.logFactory(t).log)("---\x3e");var a=e.vendors.jquery.$;a(function e(){var t=a(".alert");if(t){var r=t.outerHeight();a(":root").css("--alert-height",r+"px"),a(document).on("click",".js-close-alert",function(e){e.preventDefault(),t.addClass("hidden"),a(":root").css("--alert-height","0px")})}})}(window.GlobalSite);
+//# sourceMappingURL=clientlib-comp-aem-alert/resources/maps/js/clientlib-comp-aem-alert.min.js.map

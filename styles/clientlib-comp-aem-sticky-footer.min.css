@@ -1,0 +1,2 @@
+.hp-sticky-mobile-footer{align-items:center;background-color:#fff;bottom:0;display:flex;justify-content:center;padding:19px 0;text-align:center;width:100%;z-index:calc(var(--main-nav-z-index) - 1)}@media (min-width:768px){.hp-sticky-mobile-footer{width:calc(100% - var(--main-nav-width-desktop))}}@media (max-width:767px){body:has(.hp-sticky-mobile-footer) .footer-layout{padding-bottom:var(--space-112)}}
+/*# sourceMappingURL=clientlib-comp-aem-sticky-footer/resources/maps/css/clientlib-comp-aem-sticky-footer.min.css.map */

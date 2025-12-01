@@ -1,0 +1,2 @@
+.skip-link{left:calc(50% - 150px);position:absolute;top:0;z-index:999}.skip-link li{display:inline;margin-right:calc(var(--space-4)*-1);white-space:nowrap}.skip-link li a{left:-99999rem;position:absolute;text-decoration:none;width:20rem}.skip-link li a:focus{background-color:gray;border-radius:0 0 2rem 2rem;color:#fff;left:0;text-align:center}@media (max-width:767px){.skip-link{display:none}}
+/*# sourceMappingURL=clientlib-comp-aem-layout-skip-link/resources/maps/css/clientlib-comp-aem-layout-skip-link.min.css.map */
